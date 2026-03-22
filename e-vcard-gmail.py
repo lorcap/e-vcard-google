@@ -12,8 +12,8 @@ parser.add_argument("filein", help="input vCard file")
 parser.add_argument("fileout", help="output vCard file")
 args = parser.parse_args()
 
-with open(args.filein, 'r') as fin,\
-     open(args.fileout, 'w') as fout:
+with open(args.filein, 'r', encoding='utf8') as fin,\
+     open(args.fileout, 'w', encoding='utf8') as fout:
 
     last_line = fin.readline()
     while True:
